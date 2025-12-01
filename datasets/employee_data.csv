@@ -1,0 +1,21 @@
+name,age,salary,department,years_experience,performance_rating
+Alice Johnson,25,50000,Engineering,2,4.2
+Bob Smith,30,60000,Marketing,5,3.8
+Charlie Brown,35,70000,Engineering,8,4.5
+Diana Miller,28,55000,HR,4,4.1
+Edward Davis,32,65000,Marketing,6,3.9
+Fiona Wilson,29,58000,Engineering,3,4.3
+George Taylor,40,80000,Management,12,4.7
+Helen Clark,27,52000,HR,3,4.0
+Ian Rodriguez,33,68000,Engineering,7,4.4
+Jessica Lee,26,54000,Marketing,2,3.7
+Kevin White,38,75000,Management,10,4.6
+Linda Martinez,31,62000,Engineering,5,4.2
+Michael Brown,34,66000,Marketing,6,4.0
+Nancy Davis,29,57000,HR,4,4.1
+Oliver Wilson,36,72000,Engineering,8,4.5
+Patricia Garcia,28,56000,Marketing,3,3.8
+Quincy Johnson,41,82000,Management,13,4.8
+Rachel Miller,30,61000,Engineering,5,4.2
+Samuel Taylor,35,69000,Marketing,7,4.1
+Teresa Anderson,32,64000,HR,6,4.3
