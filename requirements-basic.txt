@@ -1,0 +1,7 @@
+# Basic Data Science Setup
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
+scikit-learn
